@@ -1,17 +1,1353 @@
 ---
-
+import Layout from '../layouts/Layout.astro';
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<Layout title="718 Modular Shelving System — Brooklyn Home Lab" description="Designed for New York living. The 718 Modular Shelving System by Brooklyn Home Lab.">
+
+  <!-- ======================================================
+       NAVIGATION
+  ====================================================== -->
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="/" class="nav__logo">
+        Brooklyn Home Lab
+      </a>
+      <ul class="nav__links">
+        <li><a href="#about">About us</a></li>
+        <li><a href="#system" class="nav__active">718 System</a></li>
+        <li><a href="#planning">Planning</a></li>
+        <li><a href="#components">Components</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav__actions">
+        <a href="#contact" class="nav__cta">Get a quote</a>
+        <button class="nav__menu-btn" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ======================================================
+       HERO
+  ====================================================== -->
+  <section class="hero" id="system">
+    <div class="hero__image img-placeholder">
+      <span>718 System — hero image</span>
+    </div>
+    <div class="hero__content">
+      <div class="container">
+        <p class="hero__eyebrow label">The 718 Modular Shelving System</p>
+        <h1 class="hero__headline">
+          Designed for the Intentional.<br />
+          Made in Brooklyn.
+        </h1>
+        <p class="hero__sub">
+          Conceived in Brooklyn in 2018, made by Brooklyn Home Lab ever since.
+        </p>
+        <div class="hero__ctas">
+          <a href="#planning" class="btn btn--filled">Start planning</a>
+          <a href="#components" class="btn">Browse components</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       INTRO — VALUE PROPOSITION
+  ====================================================== -->
+  <section class="section" id="about">
+    <div class="container intro-grid">
+      <div class="intro-grid__text">
+        <span class="label">What we believe</span>
+        <div class="divider"></div>
+        <h2>Fair price.<br />Honest product.<br />Built to outlast you.</h2>
+        <p>
+          Brooklyn Home Lab sells direct — no showroom markup, no middlemen.
+          Everyone pays the same fair price. We don't do seasonal sales or
+          promotional discounts. The price is the price.
+        </p>
+        <br />
+        <p>
+          The 718 System is built around five principles your furniture should live by:
+        </p>
+        <ul class="principles">
+          <li><strong>Start small.</strong> One wall section is enough to begin.</li>
+          <li><strong>Add to it.</strong> New components integrate seamlessly with your original order.</li>
+          <li><strong>Take it with you.</strong> Designed to move apartments — and move again.</li>
+          <li><strong>Reconfigure it.</strong> Your life changes. Your shelves can change with it.</li>
+          <li><strong>Hand it on.</strong> Give it to your kids. Or sell it. It holds its value.</li>
+        </ul>
+      </div>
+      <div class="intro-grid__image img-placeholder">
+        <span>Brooklyn apartment — 718 System in use</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       PLANNING SERVICE
+  ====================================================== -->
+  <section class="section section--gray" id="planning">
+    <div class="container">
+      <span class="label">Free planning service</span>
+      <div class="divider"></div>
+      <div class="planning-grid">
+        <div class="planning-grid__text">
+          <h2>Your own planner.<br />No commission. No pressure.</h2>
+          <p>
+            Every Brooklyn Home Lab customer is paired with a personal planner
+            — a real human based in Brooklyn who knows the 718 System inside out.
+            They earn a salary, not commission. Their only goal is to get your
+            space exactly right.
+          </p>
+          <br />
+          <p>
+            Your planner will review your space, suggest configurations, and
+            send you a detailed quote. Most customers work with the same planner
+            for years — through moves, new rooms, and growing families.
+          </p>
+          <br />
+          <blockquote class="quote">
+            "Two apartments and five years later, I'm still working with Maya.
+            She remembered exactly what I had and knew what to add."
+            <cite>— Theo R., Bed-Stuy</cite>
+          </blockquote>
+          <br />
+          <a href="#contact" class="btn">Meet our planners</a>
+        </div>
+        <div class="planning-grid__images">
+          <div class="planner-card img-placeholder">
+            <span>Maya — Brooklyn Home Lab planner</span>
+          </div>
+          <div class="planner-card img-placeholder">
+            <span>James — Brooklyn Home Lab planner</span>
+          </div>
+          <div class="planner-card img-placeholder">
+            <span>Priya — Brooklyn Home Lab planner</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       ADAPTABILITY
+  ====================================================== -->
+  <section class="section" id="components">
+    <div class="container">
+      <span class="label">The system</span>
+      <div class="divider"></div>
+      <div class="adapt-grid">
+        <div>
+          <h2>One track.<br />Endless configurations.</h2>
+          <p>
+            The 718 System is built around a powder-coated steel E-Track —
+            the same track in every wall-mounted, compressed, and freestanding
+            configuration. Uprights, shelves, drawers, desktops, and cabinets
+            all click into the same system.
+          </p>
+          <br />
+          <p>
+            Choose from two bay widths: <strong>24 inches</strong> (ideal for tighter walls)
+            and <strong>36 inches</strong> (our most popular). Combine them for
+            27 distinct configurations across a standard NYC wall.
+          </p>
+          <br />
+          <a href="#components" class="btn">Browse all components</a>
+        </div>
+        <div class="adapt-demos">
+          <div class="adapt-demo">
+            <div class="adapt-demo__img img-placeholder">
+              <span>24" bay</span>
+            </div>
+            <p class="adapt-demo__label">24 in. bay</p>
+          </div>
+          <div class="adapt-demo">
+            <div class="adapt-demo__img img-placeholder">
+              <span>36" bay</span>
+            </div>
+            <p class="adapt-demo__label">36 in. bay</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       GALLERY — TIMELESSNESS
+  ====================================================== -->
+  <section class="section section--gray">
+    <div class="container">
+      <span class="label">In the wild</span>
+      <div class="divider"></div>
+      <h2 class="gallery-headline">
+        The 718 System was conceived to be timeless.
+      </h2>
+      <div class="gallery-grid">
+        <div class="gallery-item gallery-item--tall img-placeholder">
+          <span>Living room, Crown Heights</span>
+        </div>
+        <div class="gallery-item img-placeholder">
+          <span>Home office, Williamsburg</span>
+        </div>
+        <div class="gallery-item img-placeholder">
+          <span>Kitchen shelving, Park Slope</span>
+        </div>
+        <div class="gallery-item gallery-item--wide img-placeholder">
+          <span>Studio apartment, Bushwick</span>
+        </div>
+        <div class="gallery-item img-placeholder">
+          <span>Library wall, Fort Greene</span>
+        </div>
+      </div>
+      <div class="gallery-cta">
+        <a href="#" class="btn">See the full gallery</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       DESIGN LEGACY
+  ====================================================== -->
+  <section class="section section--black">
+    <div class="container legacy-grid">
+      <div>
+        <span class="label">Origin</span>
+        <div class="divider"></div>
+        <h2>Designed in Brooklyn.<br />Influenced by the best.</h2>
+        <p>
+          The 718 System was designed by Marcus Webb, a Brooklyn-born
+          industrial designer who spent a decade studying the great
+          modular furniture systems of the 20th century before setting
+          out to build something new — something made for the specific
+          constraints and character of New York apartments.
+        </p>
+        <br />
+        <p>
+          Webb's guiding principle: furniture should be honest about
+          what it is. No veneers. No hidden complexity. Every component
+          is what it looks like, does what it says, and can be repaired
+          by the person who owns it.
+        </p>
+        <br />
+        <p>
+          Brooklyn Home Lab holds the exclusive design and manufacturing
+          rights to the 718 System. It is made in small batches in our
+          Red Hook workshop.
+        </p>
+      </div>
+      <div class="legacy-image img-placeholder">
+        <span>Marcus Webb — designer, Brooklyn Home Lab</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       INSTALLATION OPTIONS
+  ====================================================== -->
+  <section class="section">
+    <div class="container">
+      <span class="label">Installation</span>
+      <div class="divider"></div>
+      <h2>Four ways to install.<br />One system.</h2>
+      <p>
+        The 718 System adapts to your walls — and to walls you don't want to touch.
+      </p>
+      <div class="install-grid">
+        <div class="install-card">
+          <div class="install-card__icon img-placeholder">
+            <span>Wall-mounted</span>
+          </div>
+          <h3>Wall-mounted</h3>
+          <p>The classic. Track mounts directly into studs or masonry. The cleanest look.</p>
+        </div>
+        <div class="install-card">
+          <div class="install-card__icon img-placeholder">
+            <span>Semi wall-mounted</span>
+          </div>
+          <h3>Semi wall-mounted</h3>
+          <p>Track mounts high on the wall with a floor foot at the base. Minimal wall contact.</p>
+        </div>
+        <div class="install-card">
+          <div class="install-card__icon img-placeholder">
+            <span>Compressed</span>
+          </div>
+          <h3>Compressed</h3>
+          <p>Spring-tensioned floor-to-ceiling. Zero wall holes. Ideal for renters.</p>
+        </div>
+        <div class="install-card">
+          <div class="install-card__icon img-placeholder">
+            <span>Freestanding</span>
+          </div>
+          <h3>Freestanding</h3>
+          <p>Fully independent unit. Move it anywhere. Works as a room divider.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       COLOR OPTIONS
+  ====================================================== -->
+  <section class="section section--gray">
+    <div class="container">
+      <span class="label">Finish options</span>
+      <div class="divider"></div>
+      <h2>Six finishes.<br />All in stock.</h2>
+      <p>All components are available in six standard finishes. Mix and match freely.</p>
+      <div class="colors-grid">
+        <div class="color-swatch">
+          <div class="color-swatch__chip" style="background:#f2f0eb; border:1px solid #ddd;"></div>
+          <span>Off-White</span>
+        </div>
+        <div class="color-swatch">
+          <div class="color-swatch__chip" style="background:#1a1a1a;"></div>
+          <span>Matte Black</span>
+        </div>
+        <div class="color-swatch">
+          <div class="color-swatch__chip" style="background:#9ea0a2;"></div>
+          <span>Aluminum</span>
+        </div>
+        <div class="color-swatch">
+          <div class="color-swatch__chip" style="background: linear-gradient(to right, #f2f0eb 50%, #c8a97e 50%);border:1px solid #ddd;"></div>
+          <span>Off-White / Maple</span>
+        </div>
+        <div class="color-swatch">
+          <div class="color-swatch__chip" style="background: linear-gradient(to right, #1a1a1a 50%, #c8a97e 50%);"></div>
+          <span>Black / Maple</span>
+        </div>
+        <div class="color-swatch">
+          <div class="color-swatch__chip" style="background: linear-gradient(to right, #9ea0a2 50%, #c8a97e 50%);"></div>
+          <span>Aluminum / Maple</span>
+        </div>
+      </div>
+      <br />
+      <a href="#contact" class="btn">Request a finish sample</a>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       DURABILITY & LONGEVITY
+  ====================================================== -->
+  <section class="section">
+    <div class="container durability-grid">
+      <div class="durability-image img-placeholder">
+        <span>718 System — 7 years in use, Crown Heights</span>
+      </div>
+      <div>
+        <span class="label">Built to last</span>
+        <div class="divider"></div>
+        <h2>Designed to never<br />become obsolete.</h2>
+        <p>
+          Every component made today is compatible with every component
+          we've ever made. If a shelf bracket breaks in ten years, we'll
+          send you a new one. If we ever discontinue a component, we'll
+          manufacture a bridge piece so your system keeps working.
+        </p>
+        <br />
+        <p>
+          We don't do model years. We don't do limited editions.
+          We don't redesign for the sake of it.
+        </p>
+        <br />
+        <blockquote class="quote">
+          "I'll never need to buy other shelves. I just add to what I have
+          when I need more. It moves with me every time I move."
+          <cite>— Simone L., Prospect Heights</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       PRICING
+  ====================================================== -->
+  <section class="section section--gray">
+    <div class="container">
+      <span class="label">Pricing</span>
+      <div class="divider"></div>
+      <div class="pricing-grid">
+        <div>
+          <h2>Honest pricing.<br />No hidden costs.</h2>
+          <p>
+            Our prices are fixed. No seasonal sales, no promo codes,
+            no loyalty discounts. If you buy today and we lower a price
+            tomorrow (rare), we'll credit the difference.
+          </p>
+          <br />
+          <p>
+            A starter configuration — one 36" bay, four shelves,
+            wall-mounted — starts at <strong>$680</strong>.
+            Spread over ten years, that's <strong>$1.31 a week</strong>.
+          </p>
+          <br />
+          <p>System configurations range from <strong>$680 – $9,400</strong> depending on size and components.</p>
+          <br />
+          <a href="#contact" class="btn">Download price list</a>
+        </div>
+        <div class="pricing-examples">
+          <div class="pricing-card">
+            <span class="label">Starter</span>
+            <div class="pricing-card__price">From $680</div>
+            <p>One bay, four shelves, wall track, hardware</p>
+          </div>
+          <div class="pricing-card">
+            <span class="label">Living Room</span>
+            <div class="pricing-card__price">From $1,840</div>
+            <p>Three bays, mixed shelves, cabinet, desk surface</p>
+          </div>
+          <div class="pricing-card">
+            <span class="label">Full Room</span>
+            <div class="pricing-card__price">From $4,200</div>
+            <p>Full wall, custom configuration, professional install</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       HOW TO ORDER
+  ====================================================== -->
+  <section class="section">
+    <div class="container">
+      <span class="label">How it works</span>
+      <div class="divider"></div>
+      <h2>Three steps to your<br />718 System.</h2>
+      <div class="steps-grid">
+        <div class="step">
+          <div class="step__number">01</div>
+          <h3>Measure &amp; photograph</h3>
+          <p>
+            Send us a few measurements and photos of your space.
+            Don't worry about being precise — your planner will guide you.
+          </p>
+        </div>
+        <div class="step">
+          <div class="step__number">02</div>
+          <h3>Describe your needs</h3>
+          <p>
+            Tell us what you store, how you work, and how you live.
+            Your planner will translate that into a configuration.
+          </p>
+        </div>
+        <div class="step">
+          <div class="step__number">03</div>
+          <h3>Receive your plan &amp; quote</h3>
+          <p>
+            We'll send a detailed layout drawing and itemized quote.
+            No obligation to proceed. No expiry date on the quote.
+          </p>
+        </div>
+      </div>
+      <div style="margin-top:3rem;">
+        <a href="#contact" class="btn btn--filled">Submit an inquiry</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       DELIVERY & INSTALLATION
+  ====================================================== -->
+  <section class="section section--gray">
+    <div class="container">
+      <span class="label">Delivery &amp; installation</span>
+      <div class="divider"></div>
+      <div class="delivery-grid">
+        <div>
+          <h2>Delivered right.<br />Installed properly.</h2>
+          <p>
+            We deliver throughout NYC and the tri-state area.
+            All deliveries are made by our own team — not a
+            third-party courier. We carry your order up the
+            stairs, we take away all packaging, and we leave
+            no mess.
+          </p>
+          <br />
+          <p>
+            Professional installation is available on every order.
+            Our installers know the 718 System completely.
+            They've installed it in pre-war walk-ups, concrete
+            lofts, and every configuration in between.
+          </p>
+          <br />
+          <blockquote class="quote">
+            "The installation team was on time, incredibly careful
+            with our walls, and done in under two hours. I expected it
+            to take all day."
+            <cite>— Daniel K., Carroll Gardens</cite>
+          </blockquote>
+        </div>
+        <div class="delivery-image img-placeholder">
+          <span>718 System — installation in progress</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       FAQ
+  ====================================================== -->
+  <section class="section" id="faq">
+    <div class="container">
+      <span class="label">FAQ</span>
+      <div class="divider"></div>
+      <h2>Common questions.</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>How long does delivery take?</summary>
+          <p>
+            Standard lead time is 6–8 weeks from order to installation.
+            Rush orders (4 weeks) are available on select configurations at an additional fee.
+            Your planner will confirm lead time when you submit your inquiry.
+          </p>
+        </details>
+        <details class="faq-item">
+          <summary>Do you ever have sales?</summary>
+          <p>
+            No. Our prices are honest from the start. A sale would mean
+            our normal price is dishonest. We don't do that.
+          </p>
+        </details>
+        <details class="faq-item">
+          <summary>Can I install it myself?</summary>
+          <p>
+            Yes — and many customers do. We include full installation instructions
+            with every order, and your planner can walk you through the process.
+            That said, professional installation is available if you'd prefer.
+          </p>
+        </details>
+        <details class="faq-item">
+          <summary>What if I'm renting and can't put holes in walls?</summary>
+          <p>
+            Our compressed (floor-to-ceiling) configuration requires zero wall holes
+            and leaves no marks. It's the most popular choice for renters and works
+            in any apartment with 8–12 foot ceilings.
+          </p>
+        </details>
+        <details class="faq-item">
+          <summary>Can I add to my system years later?</summary>
+          <p>
+            Absolutely — that's the whole point. Components made today are
+            compatible with components made in 2018. Your order history is
+            on file with your planner and we can always extend your system seamlessly.
+          </p>
+        </details>
+        <details class="faq-item">
+          <summary>What if something breaks?</summary>
+          <p>
+            We replace it. Every component is available individually.
+            Contact your planner or reach us directly and we'll sort it out.
+          </p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       CONTACT CTA
+  ====================================================== -->
+  <section class="section section--black" id="contact">
+    <div class="container contact-cta">
+      <span class="label">Get started</span>
+      <div class="divider"></div>
+      <h2>Ready to plan your space?</h2>
+      <p>
+        Tell us about your apartment. A Brooklyn Home Lab planner will
+        get back to you within one business day — with no obligation to buy.
+      </p>
+      <br />
+      <form class="contact-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="neighborhood">Neighborhood</label>
+          <input type="text" id="neighborhood" name="neighborhood" placeholder="e.g. Williamsburg, Park Slope" />
+        </div>
+        <div class="form-group">
+          <label for="message">Tell us about your space</label>
+          <textarea id="message" name="message" rows="4" placeholder="Room size, what you're looking to store, any constraints..."></textarea>
+        </div>
+        <button type="submit" class="btn btn--white">Send inquiry</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       FOOTER
+  ====================================================== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-brand__name">Brooklyn Home Lab</div>
+        <p class="footer-brand__tagline">The 718 Modular Shelving System.<br />Made in Red Hook, Brooklyn.</p>
+        <div class="footer-social">
+          <a href="#">Instagram</a>
+          <a href="#">Pinterest</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>718 System</h4>
+        <ul>
+          <li><a href="#system">Overview</a></li>
+          <li><a href="#components">Components</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#">Download planning guide</a></li>
+          <li><a href="#">Download price list</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#about">About us</a></li>
+          <li><a href="#planning">Our planners</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Trade &amp; professional</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Customer care</h4>
+        <ul>
+          <li><a href="#contact">Contact us</a></li>
+          <li><a href="#">Track your order</a></li>
+          <li><a href="#">Installation support</a></li>
+          <li><a href="#">Spare parts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>&copy; 2025 Brooklyn Home Lab. All rights reserved.</p>
+      <div class="footer-legal">
+        <a href="#">Privacy policy</a>
+        <a href="#">Cookie policy</a>
+        <a href="#">Terms of use</a>
+      </div>
+    </div>
+  </footer>
+
+</Layout>
+
+<style>
+  /* ===== HEADER / NAV ===== */
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--white);
+    border-bottom: 1px solid var(--gray-light);
+  }
+
+  .nav {
+    display: flex;
+    align-items: center;
+    height: 4rem;
+    gap: 2rem;
+  }
+
+  .nav__logo {
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .nav__links {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    margin-left: auto;
+  }
+
+  .nav__links a {
+    font-size: 0.8rem;
+    letter-spacing: 0.04em;
+    color: var(--gray-dark);
+  }
+
+  .nav__links a:hover,
+  .nav__active {
+    color: var(--black) !important;
+  }
+
+  .nav__actions {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-left: 2rem;
+  }
+
+  .nav__cta {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 0.5rem 1.25rem;
+    border: 1.5px solid var(--black);
+    white-space: nowrap;
+    transition: background 0.2s, color 0.2s;
+  }
+
+  .nav__cta:hover {
+    background: var(--black);
+    color: var(--white);
+    text-decoration: none;
+  }
+
+  .nav__menu-btn {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    padding: 0.25rem;
+  }
+
+  .nav__menu-btn span {
+    display: block;
+    width: 22px;
+    height: 2px;
+    background: var(--black);
+  }
+
+  @media (max-width: 768px) {
+    .nav__links { display: none; }
+    .nav__cta { display: none; }
+    .nav__menu-btn { display: flex; }
+    .nav__logo { margin-right: auto; }
+  }
+
+  /* ===== HERO ===== */
+  .hero {
+    position: relative;
+    min-height: 92vh;
+    display: grid;
+  }
+
+  .hero__image {
+    position: absolute;
+    inset: 0;
+    background: #d8d5cf;
+  }
+
+  .hero__image span {
+    position: absolute;
+    bottom: 2rem;
+    left: 2rem;
+    font-size: 0.7rem;
+  }
+
+  .hero__content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: flex-end;
+    padding: 5rem 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.5) 0%, transparent 60%);
+    color: var(--white);
+  }
+
+  .hero__eyebrow {
+    color: rgba(255,255,255,0.7);
+    margin-bottom: 0.75rem;
+  }
+
+  .hero__headline {
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1.05;
+    color: var(--white);
+    margin-bottom: 1rem;
+    max-width: 14ch;
+  }
+
+  .hero__sub {
+    font-size: 1.1rem;
+    color: rgba(255,255,255,0.75);
+    margin-bottom: 2.5rem;
+    max-width: 40ch;
+  }
+
+  .hero__ctas {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  /* ===== INTRO ===== */
+  .intro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6rem;
+    align-items: start;
+  }
+
+  .intro-grid__image {
+    aspect-ratio: 3/4;
+    position: sticky;
+    top: 6rem;
+  }
+
+  .principles {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-top: 1.5rem;
+  }
+
+  .principles li {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    padding-left: 1.25rem;
+    border-left: 2px solid var(--gray-light);
+    color: var(--gray-dark);
+  }
+
+  @media (max-width: 900px) {
+    .intro-grid {
+      grid-template-columns: 1fr;
+      gap: 3rem;
+    }
+    .intro-grid__image {
+      position: static;
+      aspect-ratio: 16/9;
+    }
+  }
+
+  /* ===== PLANNING ===== */
+  .planning-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6rem;
+    align-items: start;
+  }
+
+  .planning-grid__images {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1rem;
+  }
+
+  .planner-card {
+    aspect-ratio: 3/4;
+    font-size: 0.65rem;
+  }
+
+  .quote {
+    font-size: 0.95rem;
+    font-style: italic;
+    line-height: 1.7;
+    color: var(--gray-dark);
+    padding-left: 1.25rem;
+    border-left: 2px solid var(--accent);
+  }
+
+  .quote cite {
+    display: block;
+    margin-top: 0.5rem;
+    font-style: normal;
+    font-size: 0.8rem;
+    color: var(--gray-mid);
+  }
+
+  @media (max-width: 900px) {
+    .planning-grid {
+      grid-template-columns: 1fr;
+      gap: 3rem;
+    }
+  }
+
+  /* ===== ADAPTABILITY ===== */
+  .adapt-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6rem;
+    align-items: center;
+  }
+
+  .adapt-demos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+  }
+
+  .adapt-demo__img {
+    aspect-ratio: 2/3;
+    margin-bottom: 0.75rem;
+  }
+
+  .adapt-demo__label {
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--gray-dark);
+    max-width: none;
+  }
+
+  @media (max-width: 900px) {
+    .adapt-grid {
+      grid-template-columns: 1fr;
+      gap: 3rem;
+    }
+  }
+
+  /* ===== GALLERY ===== */
+  .gallery-headline {
+    margin-bottom: 2.5rem;
+    max-width: 20ch;
+  }
+
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 280px 280px;
+    gap: 1rem;
+  }
+
+  .gallery-item {
+    font-size: 0.7rem;
+  }
+
+  .gallery-item--tall {
+    grid-row: span 2;
+  }
+
+  .gallery-item--wide {
+    grid-column: span 2;
+  }
+
+  .gallery-cta {
+    margin-top: 2.5rem;
+  }
+
+  @media (max-width: 768px) {
+    .gallery-grid {
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: auto;
+    }
+    .gallery-item--tall,
+    .gallery-item--wide {
+      grid-row: auto;
+      grid-column: auto;
+    }
+    .gallery-item {
+      aspect-ratio: 4/3;
+    }
+  }
+
+  /* ===== LEGACY ===== */
+  .legacy-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6rem;
+    align-items: start;
+  }
+
+  .legacy-image {
+    aspect-ratio: 3/4;
+  }
+
+  @media (max-width: 900px) {
+    .legacy-grid {
+      grid-template-columns: 1fr;
+      gap: 3rem;
+    }
+    .legacy-image {
+      aspect-ratio: 16/9;
+    }
+  }
+
+  /* ===== INSTALLATION ===== */
+  .install-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    margin-top: 3rem;
+  }
+
+  .install-card__icon {
+    aspect-ratio: 3/4;
+    margin-bottom: 1.25rem;
+    font-size: 0.7rem;
+  }
+
+  .install-card h3 {
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .install-card p {
+    font-size: 0.9rem;
+  }
+
+  @media (max-width: 900px) {
+    .install-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (max-width: 500px) {
+    .install-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  /* ===== COLORS ===== */
+  .colors-grid {
+    display: flex;
+    gap: 2.5rem;
+    margin-top: 2.5rem;
+    flex-wrap: wrap;
+  }
+
+  .color-swatch {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  .color-swatch__chip {
+    width: 5rem;
+    height: 5rem;
+    border-radius: 50%;
+  }
+
+  .color-swatch span {
+    font-size: 0.75rem;
+    color: var(--gray-dark);
+    text-align: center;
+  }
+
+  /* ===== DURABILITY ===== */
+  .durability-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6rem;
+    align-items: center;
+  }
+
+  .durability-image {
+    aspect-ratio: 4/5;
+  }
+
+  @media (max-width: 900px) {
+    .durability-grid {
+      grid-template-columns: 1fr;
+      gap: 3rem;
+    }
+  }
+
+  /* ===== PRICING ===== */
+  .pricing-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6rem;
+    align-items: start;
+  }
+
+  .pricing-examples {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .pricing-card {
+    padding: 1.75rem 2rem;
+    border: 1px solid var(--gray-light);
+    background: var(--white);
+  }
+
+  .pricing-card__price {
+    font-size: 1.75rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin: 0.5rem 0;
+  }
+
+  .pricing-card p {
+    font-size: 0.85rem;
+    max-width: none;
+  }
+
+  @media (max-width: 900px) {
+    .pricing-grid {
+      grid-template-columns: 1fr;
+      gap: 3rem;
+    }
+  }
+
+  /* ===== STEPS ===== */
+  .steps-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3rem;
+    margin-top: 3rem;
+  }
+
+  .step__number {
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--gray-light);
+    line-height: 1;
+    margin-bottom: 1.25rem;
+    letter-spacing: -0.04em;
+  }
+
+  @media (max-width: 768px) {
+    .steps-grid {
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+  }
+
+  /* ===== DELIVERY ===== */
+  .delivery-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6rem;
+    align-items: center;
+  }
+
+  .delivery-image {
+    aspect-ratio: 4/5;
+  }
+
+  @media (max-width: 900px) {
+    .delivery-grid {
+      grid-template-columns: 1fr;
+      gap: 3rem;
+    }
+  }
+
+  /* ===== FAQ ===== */
+  .faq-list {
+    margin-top: 2.5rem;
+    max-width: 720px;
+  }
+
+  .faq-item {
+    border-top: 1px solid var(--gray-light);
+  }
+
+  .faq-item:last-child {
+    border-bottom: 1px solid var(--gray-light);
+  }
+
+  .faq-item summary {
+    padding: 1.25rem 0;
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .faq-item summary::-webkit-details-marker { display: none; }
+
+  .faq-item summary::after {
+    content: '+';
+    font-size: 1.25rem;
+    font-weight: 300;
+    color: var(--gray-mid);
+    transition: transform 0.2s;
+  }
+
+  .faq-item[open] summary::after {
+    transform: rotate(45deg);
+  }
+
+  .faq-item p {
+    padding-bottom: 1.5rem;
+    font-size: 0.9rem;
+  }
+
+  /* ===== CONTACT FORM ===== */
+  .contact-cta {
+    max-width: 720px;
+  }
+
+  .contact-cta h2 {
+    color: var(--white);
+  }
+
+  .contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    margin-top: 2rem;
+  }
+
+  .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+  }
+
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+
+  .form-group label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--gray-mid);
+  }
+
+  .form-group input,
+  .form-group textarea {
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.2);
+    color: var(--white);
+    padding: 0.75rem 1rem;
+    font-family: inherit;
+    font-size: 0.9rem;
+    outline: none;
+    transition: border-color 0.2s;
+    resize: vertical;
+  }
+
+  .form-group input::placeholder,
+  .form-group textarea::placeholder {
+    color: rgba(255,255,255,0.3);
+  }
+
+  .form-group input:focus,
+  .form-group textarea:focus {
+    border-color: rgba(255,255,255,0.6);
+  }
+
+  @media (max-width: 600px) {
+    .form-row { grid-template-columns: 1fr; }
+  }
+
+  /* ===== FOOTER ===== */
+  .footer {
+    background: var(--off-white);
+    border-top: 1px solid var(--gray-light);
+    padding-top: 4rem;
+  }
+
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 3rem;
+    padding-bottom: 4rem;
+    border-bottom: 1px solid var(--gray-light);
+  }
+
+  .footer-brand__name {
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+  }
+
+  .footer-brand__tagline {
+    font-size: 0.85rem;
+    color: var(--gray-dark);
+    max-width: none;
+    line-height: 1.7;
+  }
+
+  .footer-social {
+    display: flex;
+    gap: 1.25rem;
+    margin-top: 1.5rem;
+  }
+
+  .footer-social a {
+    font-size: 0.75rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--gray-dark);
+  }
+
+  .footer-col h4 {
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-bottom: 1.25rem;
+  }
+
+  .footer-col ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .footer-col ul a {
+    font-size: 0.85rem;
+    color: var(--gray-dark);
+  }
+
+  .footer-col ul a:hover {
+    color: var(--black);
+  }
+
+  .footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 2rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .footer-bottom p {
+    font-size: 0.75rem;
+    color: var(--gray-mid);
+    max-width: none;
+  }
+
+  .footer-legal {
+    display: flex;
+    gap: 1.5rem;
+  }
+
+  .footer-legal a {
+    font-size: 0.75rem;
+    color: var(--gray-mid);
+  }
+
+  @media (max-width: 900px) {
+    .footer-grid {
+      grid-template-columns: 1fr 1fr;
+    }
+    .footer-brand {
+      grid-column: span 2;
+    }
+  }
+
+  @media (max-width: 500px) {
+    .footer-grid {
+      grid-template-columns: 1fr;
+    }
+    .footer-brand {
+      grid-column: auto;
+    }
+  }
+</style>
